@@ -20,6 +20,7 @@ public class leap {
         }
         else {
             System.out.println("Entered year is not a leap yeat");
+            System.out.println();
         }
 
     }
